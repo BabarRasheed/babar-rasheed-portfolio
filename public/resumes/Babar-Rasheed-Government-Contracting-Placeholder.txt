@@ -1,0 +1,20 @@
+BABAR RASHEED - U.S. GOVERNMENT CONTRACTING & PROPOSAL CONSULTANT RESUME PLACEHOLDER
+===================================================================================
+
+Dear Visitor / Administrator,
+
+This file is a placeholder for Babar Rasheed's Government Contracting & Proposal Resume.
+
+To upload the actual resume PDF:
+1. Save your resume as a PDF file.
+2. Name it exactly: "Babar-Rasheed-Government-Contracting.pdf"
+3. Copy the file into the "/public/resumes/" directory of this project, replacing the placeholder.
+
+Summary of Profile:
+------------------
+- Name: Babar Rasheed
+- Title: U.S. Public-Sector Business Development & Proposal Consultant
+- Experience: 8+ Years (SAM.gov, GSA Schedule MAS, RFPs, RFQs, RFIs, Compliance Matrices, Proposal Quality Reviews)
+- Location: Pakistan (Remote / International Availability)
+- Email: babar.gsa@gmail.com
+- LinkedIn: https://linkedin.com/in/babar-rasheed

@@ -1,0 +1,21 @@
+BABAR RASHEED - BACKEND & AI ENGINEER RESUME PLACEHOLDER
+======================================================
+
+Dear Visitor / Administrator,
+
+This file is a placeholder for Babar Rasheed's Backend & AI Engineer Resume.
+
+To upload the actual resume PDF:
+1. Save your resume as a PDF file.
+2. Name it exactly: "Babar-Rasheed-Backend-AI-Engineer.pdf"
+3. Copy the file into the "/public/resumes/" directory of this project, replacing the placeholder.
+
+Summary of Profile:
+------------------
+- Name: Babar Rasheed
+- Title: Backend & AI Engineer
+- Experience: 4+ Years (Python, Django, FastAPI, Celery, Redis, AWS, Docker, RAG)
+- Location: Pakistan (Remote / International Availability)
+- Email: babar.gsa@gmail.com
+- GitHub: https://github.com/babarrasheed
+- LinkedIn: https://linkedin.com/in/babar-rasheed
